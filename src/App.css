@@ -1,0 +1,38 @@
+/* App.css */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #fff; color: #243240; }
+
+.container { max-width: 980px; margin: 30px auto; padding: 20px; }
+
+.hero { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+.hero .logo { width: 64px; height: 64px; object-fit: contain; }
+.hero h1 { font-size: 48px; margin: 0; font-weight: 700; color: #173342; }
+
+.form {
+  display: flex; gap: 10px; align-items: center; margin: 18px 0 30px 0; flex-wrap: wrap;
+}
+.input {
+  padding: 10px 12px; border-radius: 6px; border: 1px solid #cfcfcf; min-width: 220px;
+}
+.fileLabel {
+  display: inline-block; padding: 8px 12px; border-radius: 8px; border: 1px dashed #ddd; cursor: pointer;
+}
+.fileLabel input { display: none; }
+.btn {
+  padding: 10px 18px; border-radius: 12px; border: none; background: #f5f7f8; cursor: pointer; font-weight: 700;
+  box-shadow: 0 2px 6px rgba(24,36,48,0.06);
+}
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.listSection h2 { font-size: 28px; margin-top: 8px; color: #173342; }
+.empty { text-align: center; margin: 30px 0; color: #556; }
+
+.livreList { list-style: none; padding: 0; margin: 0; }
+.livreItem {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 14px; border-radius: 10px; border: 1px solid #f0f0f0; margin-bottom: 10px;
+}
+.livreActions { display:flex; gap:10px; align-items:center; }
+.link { text-decoration: none; padding: 6px 10px; border-radius: 6px; background: #eef6fb; color: #0b5b87; }
+.delBtn { padding: 6px 10px; border-radius:6px; border: none; background:#ffdede; cursor:pointer; }
+.noFile { color: #888; font-size: 13px; }
